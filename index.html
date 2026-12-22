@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ropa de trabajo y uniformes para empresas | DIVISEEM Córdoba</title>
-    <meta name="description" content="Fábrica de ropa de trabajo y uniformes para empresas en Córdoba. Buzos, camperas, mamelucos y chombas con tu logo bordado o estampado. Envíos a todo el país.">
+    <title>Uniformes y ropa de trabajo para empresas en Córdoba | DIVISEEM</title>
+    <meta name="description" content="Fábrica de uniformes y ropa de trabajo para empresas en Córdoba. Buzos, camperas, mamelucos, chombas y pantalones con tu logo bordado o estampado. Desde 10 unidades por prenda, envíos a todo el país.">
     <meta name="theme-color" content="#FF6B00">
     <link rel="canonical" href="https://diviseem.com.ar/">
 
@@ -29,8 +29,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="preload" as="image" href="imagen/opt/primera-imagen.jpg">
+    <link rel="preload" as="image" href="imagen/opt/campera-gabardina.jpg?v=2">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="renovacion.css">
 
     <!-- Datos estructurados para Google -->
     <script type="application/ld+json">
@@ -58,9 +59,24 @@
                     "addressRegion": "Córdoba",
                     "addressCountry": "AR"
                 },
-                "areaServed": {
-                    "@type": "Country",
-                    "name": "Argentina"
+                "areaServed": [
+                    { "@type": "AdministrativeArea", "name": "Córdoba" },
+                    { "@type": "AdministrativeArea", "name": "Santa Fe" },
+                    { "@type": "Country", "name": "Argentina" }
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Uniformes y ropa de trabajo",
+                    "itemListElement": [
+                        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Buzo básico", "image": "https://diviseem.com.ar/imagen/opt/buzo-cuello-base.jpg" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Buzo cuello medio cierre", "image": "https://diviseem.com.ar/imagen/opt/buzo-cuello-medio-cierre.jpg" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Campera forrada", "image": "https://diviseem.com.ar/imagen/opt/campera-gabardina.jpg" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Mameluco", "image": "https://diviseem.com.ar/imagen/opt/mameluco-gabardina.jpg" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Chomba", "image": "https://diviseem.com.ar/imagen/opt/chomba-manga-corta.jpg" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Remera", "image": "https://diviseem.com.ar/imagen/opt/remera-manga-corta.jpg" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Camisa manga larga", "image": "https://diviseem.com.ar/imagen/opt/camisa-hombre.jpg" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Pantalón cargo", "image": "https://diviseem.com.ar/imagen/opt/pantalon-cargo.jpg" } }
+                    ]
                 },
                 "contactPoint": {
                     "@type": "ContactPoint",
@@ -85,6 +101,17 @@
                 "name": "DIVISEEM",
                 "inLanguage": "es-AR",
                 "publisher": { "@id": "https://diviseem.com.ar/#empresa" }
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://diviseem.com.ar/#preguntas",
+                "mainEntity": [
+                    { "@type": "Question", "name": "¿Cuál es el pedido mínimo?", "acceptedAnswer": { "@type": "Answer", "text": "El pedido mínimo es de 10 unidades por prenda." } },
+                    { "@type": "Question", "name": "¿Cuánto tarda la entrega?", "acceptedAnswer": { "@type": "Answer", "text": "La entrega se estipula de 30 a 60 días según lo acordado, con envío a todo el país mediante empresas de transporte con seguimiento." } },
+                    { "@type": "Question", "name": "¿Pueden poner el logo de mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. El logo se puede bordar, estampar o aplicar según tu necesidad." } },
+                    { "@type": "Question", "name": "¿Con qué telas trabajan?", "acceptedAnswer": { "@type": "Answer", "text": "Confeccionamos con telas de marcas líderes del mercado textil argentino, como Grafa, Santista Workwear, INTA y Grupo Ritex." } },
+                    { "@type": "Question", "name": "¿Hacen envíos fuera de Córdoba?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, llegamos a cualquier punto de Argentina con empresas de transporte con seguimiento en cada envío." } }
+                ]
             }
         ]
     }
@@ -94,7 +121,6 @@
 </head>
 
 <body>
-
 <a href="#contenido" class="skip-link">Saltar al contenido</a>
 
 <header class="header">
@@ -113,11 +139,11 @@
 
         <nav class="nav" aria-label="Principal">
             <ul class="nav-menu" id="nav-menu">
-                <li><a href="#nosotros">Sobre nosotros</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
                 <li><a href="#proceso">Cómo trabajamos</a></li>
-                <li><a href="#elegirnos">Por qué elegirnos</a></li>
                 <li><a href="#productos">Productos</a></li>
                 <li><a href="#clientes">Clientes</a></li>
+                <li><a href="#empresas">Para compras</a></li>
                 <li>
                     <a href="#contacto" class="btn-primary">
                         Solicitar cotización
@@ -134,21 +160,23 @@
     <section class="hero" id="top">
         <div class="container hero-grid">
             <div class="hero-text">
-                <span class="hero-badge">Indumentaria Corporativa e Industrial</span>
-                <h1>Ropa de trabajo y uniformes para empresas</h1>
-                <p>Confección a medida, control de calidad constante y entrega puntual a todo el país.</p>
+                <span class="hero-badge">Fábrica de uniformes en Córdoba</span>
+                <h1>Uniformes y ropa de trabajo <span class="accent">con la identidad de tu empresa</span></h1>
+                <p>Confeccionamos a medida buzos, camperas, mamelucos, chombas y pantalones, con tu logo bordado o estampado. Control de calidad en cada etapa y entrega a todo el país.</p>
                 <div class="hero-btns">
                     <a href="#productos" class="btn-primary">Armar mi pedido</a>
-                    <a href="#clientes" class="btn-outline">Ver clientes</a>
+                    <a href="#empresas" class="btn-outline btn-outline-light">Soy de compras</a>
                 </div>
+                <ul class="hero-facts">
+                    <li><strong>+300</strong><span>empresas atendidas</span></li>
+                    <li><strong>10 u.</strong><span>pedido mínimo por prenda</span></li>
+                    <li><strong>30 a 60</strong><span>días de entrega</span></li>
+                </ul>
             </div>
-            <div class="hero-image">
-                <img
-                    src="imagen/opt/primera-imagen.jpg"
-                    alt="Confección y trabajo industrial Diviseem"
-                    width="1200" height="1800"
-                    fetchpriority="high"
-                >
+            <div class="hero-visual" aria-hidden="true">
+                <img class="hv-main" src="imagen/opt/campera-gabardina.jpg?v=2" alt="" width="800" height="1200" fetchpriority="high">
+                <img class="hv-a" src="imagen/opt/mameluco-gabardina.jpg?v=2" alt="" width="800" height="1200">
+                <img class="hv-b" src="imagen/opt/chomba-manga-corta.jpg?v=2" alt="" width="800" height="1200">
             </div>
         </div>
     </section>
@@ -158,11 +186,11 @@
         <div class="container">
             <div class="about-grid">
                 <div class="about-image">
-                    <img src="imagen/opt/sobre-nosotros.jpg" alt="Producción textil Diviseem" width="1200" height="674" loading="lazy" decoding="async">
+                    <img src="imagen/opt/sobre-nosotros.jpg" alt="Indumentaria de trabajo con cintas reflectivas" width="1200" height="674" loading="lazy" decoding="async">
                 </div>
                 <div class="about-content">
                     <h2>Sobre nosotros</h2>
-                    <p>Somos una empresa argentina especializada en la producción de uniformes de trabajo para empresas de distintos rubros e industrias.</p>
+                    <p>Somos una fábrica familiar de Córdoba especializada en uniformes de trabajo para empresas de distintos rubros e industrias.</p>
                     <p>Con años de experiencia en el sector, ofrecemos soluciones textiles adaptadas a los requerimientos específicos de cada cliente, garantizando calidad, puntualidad y atención personalizada en cada entrega.</p>
                 </div>
             </div>
@@ -216,17 +244,17 @@
             </div>
             <div class="features-grid">
                 <div class="feature-box">
-                    <div class="feature-icon">✓</div>
+                    <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l6 4V9l6 4V5h6v16z"/></svg></div>
                     <h3>Producción flexible</h3>
                     <p>Capacidad para responder a pedidos de grandes volúmenes con supervisión de calidad constante en todas las etapas del proceso.</p>
                 </div>
                 <div class="feature-box">
-                    <div class="feature-icon">✓</div>
+                    <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5zm-1.2 14.2L7 12.4l1.4-1.4 2.4 2.4 4.8-4.8L17 10z"/></svg></div>
                     <h3>Calidad garantizada</h3>
                     <p>Materiales resistentes y acompañamiento cercano luego de la entrega para asegurar la satisfacción del cliente.</p>
                 </div>
                 <div class="feature-box">
-                    <div class="feature-icon">✓</div>
+                    <div class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v9H3zm11 3h4l3 3v3h-7zM6.5 19a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm11 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg></div>
                     <h3>Cobertura nacional</h3>
                     <p>Trabajamos con empresas de transporte con seguimiento en cada envío, llegando a cualquier punto de Argentina en los tiempos pactados.</p>
                 </div>
@@ -466,6 +494,72 @@
         </div>
     </section>
 
+    <!-- Para áreas de compras -->
+    <section id="empresas" class="b2b">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-subtitle">Para áreas de compras y RR. HH.</span>
+                <h2>Todo lo que necesitás para darnos de alta como proveedor</h2>
+                <p>Trabajamos con empresas medianas y grandes que necesitan uniformar a todo su personal con la misma calidad en cada reposición.</p>
+            </div>
+            <div class="b2b-grid">
+                <div class="b2b-card">
+                    <h3>Datos de la empresa</h3>
+                    <dl>
+                        <div><dt>Razón social</dt><dd>DIVISEEM SAS</dd></div>
+                        <div><dt>CUIT</dt><dd>30-71647677-0</dd></div>
+                        <div><dt>Domicilio</dt><dd>Saavedra 50, Unquillo, Córdoba</dd></div>
+                        <div><dt>Contacto comercial</dt><dd><a href="mailto:comercial@diviseem.com.ar">comercial@diviseem.com.ar</a></dd></div>
+                    </dl>
+                </div>
+                <div class="b2b-card">
+                    <h3>Condiciones de trabajo</h3>
+                    <ul class="b2b-list">
+                        <li>Pedido mínimo de 10 unidades por prenda</li>
+                        <li>Entrega de 30 a 60 días según lo acordado</li>
+                        <li>Logo bordado, estampado o aplicado</li>
+                        <li>Envíos a todo el país con seguimiento</li>
+                        <li>Visitas para evaluar moldería y talles</li>
+                    </ul>
+                </div>
+                <div class="b2b-card b2b-downloads">
+                    <h3>Documentación</h3>
+                    <p class="b2b-doc-text">Te enviamos por mail el catálogo, las tablas de talles y los datos que necesites para el alta.</p>
+                    <a class="btn-primary b2b-cta" href="mailto:comercial@diviseem.com.ar?subject=Alta%20de%20proveedor%20-%20DIVISEEM">Pedir alta de proveedor</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section id="preguntas" class="faq">
+        <div class="container faq-inner">
+            <div class="section-title">
+                <h2>Preguntas frecuentes</h2>
+            </div>
+            <details>
+                <summary>¿Cuál es el pedido mínimo?</summary>
+                <p>El pedido mínimo es de 10 unidades por prenda.</p>
+            </details>
+            <details>
+                <summary>¿Cuánto tarda la entrega?</summary>
+                <p>La entrega se estipula de 30 a 60 días según lo acordado, con envío a todo el país mediante empresas de transporte con seguimiento.</p>
+            </details>
+            <details>
+                <summary>¿Pueden poner el logo de mi empresa?</summary>
+                <p>Sí. El logo se puede bordar, estampar o aplicar según tu necesidad. En la ficha de cada producto podés probar cómo queda con tu logo.</p>
+            </details>
+            <details>
+                <summary>¿Con qué telas trabajan?</summary>
+                <p>Confeccionamos con telas de marcas líderes del mercado textil argentino, como Grafa, Santista Workwear, INTA y Grupo Ritex.</p>
+            </details>
+            <details>
+                <summary>¿Hacen envíos fuera de Córdoba?</summary>
+                <p>Sí, llegamos a cualquier punto de Argentina con empresas de transporte con seguimiento en cada envío.</p>
+            </details>
+        </div>
+    </section>
+
     <!-- Contacto -->
     <section id="contacto">
         <div class="container">
@@ -519,25 +613,27 @@
                 <p><a href="#productos">Productos</a></p>
                 <p><a href="#proveedores">Proveedores</a></p>
                 <p><a href="#clientes">Clientes</a></p>
+                <p><a href="#empresas">Para compras</a></p>
+                <p><a href="#preguntas">Preguntas frecuentes</a></p>
             </div>
 
             <div class="footer-contact">
                 <h4>Contacto</h4>
 
                 <div class="footer-contact-item">
-                    <span class="contact-icon location-icon">⌖</span>
+                    <span class="contact-icon location-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
                     <span>Saavedra 50 - Unquillo - Córdoba</span>
                 </div>
 
                 <div class="footer-contact-item">
-                    <span class="contact-icon whatsapp-icon">◉</span>
+                    <span class="contact-icon whatsapp-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"/></svg></span>
                     <a href="https://wa.me/5493543532037" target="_blank" rel="noopener noreferrer">
                         +54 9 3543 532037
                     </a>
                 </div>
 
                 <div class="footer-contact-item">
-                    <span class="contact-icon mail-icon">✉</span>
+                    <span class="contact-icon mail-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-email"/></svg></span>
                     <a href="mailto:comercial@diviseem.com.ar">
                         comercial@diviseem.com.ar
                     </a>

@@ -1,0 +1,478 @@
+/* =========================================================
+   Renovación visual 2027
+   Se carga después de styles.css y solo pisa lo necesario.
+   ========================================================= */
+
+:root {
+    --ink: #14171A;          /* fondo oscuro industrial */
+    --ink-2: #1F2429;
+    --ink-line: rgba(255, 255, 255, 0.12);
+    --sand: #F4F1EC;         /* fondo cálido claro */
+    --radius: 14px;
+}
+
+body {
+    color: #3D4248;
+}
+
+h1, h2, h3 {
+    letter-spacing: -0.02em;
+}
+
+/* Botones */
+.btn-primary {
+    border-radius: 8px;
+    padding: 14px 26px;
+    box-shadow: 0 6px 18px rgba(255, 107, 0, 0.25);
+}
+
+.btn-outline {
+    border-radius: 8px;
+    padding: 12px 24px;
+}
+
+.btn-outline-light {
+    border-color: rgba(255, 255, 255, 0.55);
+    color: #FFFFFF !important;
+}
+
+.btn-outline-light:hover {
+    background: #FFFFFF;
+    color: var(--ink) !important;
+}
+
+/* ---------- Hero oscuro ---------- */
+.hero {
+    position: relative;
+    padding: 96px 0 104px;
+    background:
+        radial-gradient(1200px 500px at 85% 10%, rgba(255, 107, 0, 0.18), transparent 60%),
+        linear-gradient(160deg, var(--ink) 0%, var(--ink-2) 100%);
+    border-bottom: none;
+    color: #D7DBDF;
+    overflow: hidden;
+}
+
+.hero-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 64px;
+}
+
+.hero-badge {
+    background: rgba(255, 107, 0, 0.14);
+    color: #FF8A33;
+    border: 1px solid rgba(255, 107, 0, 0.35);
+}
+
+.hero h1 {
+    color: #FFFFFF;
+    font-size: 54px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+}
+
+.hero h1 .accent {
+    display: block;
+    color: var(--primary);
+}
+
+.hero p {
+    color: #C3C8CE;
+    font-size: 18px;
+    max-width: 560px;
+}
+
+.hero-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px;
+    margin-top: 44px;
+    padding-top: 28px;
+    border-top: 1px solid var(--ink-line);
+    list-style: none;
+}
+
+.hero-facts li {
+    display: grid;
+    gap: 2px;
+}
+
+.hero-facts strong {
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero-facts span {
+    color: #9AA1A9;
+    font-size: 14px;
+}
+
+.hero-visual {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+    height: 470px;
+}
+
+.hero-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--radius);
+    background: #2A3036;
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
+}
+
+.hero-visual .hv-main {
+    grid-row: 1 / span 2;
+    object-position: center 20%;
+}
+
+.hero-visual .hv-a { object-position: center 5%; }
+.hero-visual .hv-b { object-position: center 25%; }
+
+/* ---------- Secciones ---------- */
+section {
+    padding: 100px 0;
+}
+
+.section-title h2 {
+    font-size: 40px;
+    line-height: 1.15;
+}
+
+.section-subtitle {
+    box-shadow: none;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    letter-spacing: 0.12em;
+}
+
+.about-image img {
+    height: 460px;
+    border-radius: var(--radius);
+    object-position: 22% center;
+}
+
+.mv-card {
+    background: var(--sand);
+    border-left: none;
+    border-top: 4px solid var(--primary);
+    border-radius: var(--radius);
+}
+
+.process {
+    background: var(--sand);
+}
+
+.process-card {
+    border: none;
+    border-radius: var(--radius);
+    box-shadow: 0 10px 30px rgba(20, 23, 26, 0.06);
+}
+
+.process-num {
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--primary-soft);
+}
+
+.feature-box {
+    border-radius: var(--radius);
+}
+
+.feature-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: var(--ink);
+}
+
+.feature-icon svg {
+    width: 26px;
+    height: 26px;
+    fill: var(--primary);
+}
+
+/* Productos: todas las fotos con el mismo encuadre */
+.featured-products {
+    background: #FFFFFF;
+}
+
+.product-image {
+    height: auto;
+    aspect-ratio: 4 / 5;
+    background: #ECEDEE;
+}
+
+.product-image img {
+    object-position: 50% 20%;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.04);
+}
+
+.product-card {
+    border-radius: var(--radius);
+    box-shadow: none;
+    border-color: #E6E8EB;
+}
+
+.product-card:hover {
+    box-shadow: 0 16px 36px rgba(20, 23, 26, 0.1);
+}
+
+.product-badge {
+    background: var(--ink);
+    color: #FFFFFF;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+}
+
+/* Proveedores y clientes */
+.suppliers-list li,
+.client-logo {
+    border-radius: var(--radius);
+}
+
+.client-logo img,
+.suppliers-list img {
+    filter: grayscale(1);
+    opacity: 0.8;
+    transition: filter 0.25s ease, opacity 0.25s ease, transform 0.3s ease;
+}
+
+.client-logo:hover img,
+.suppliers-list li:hover img {
+    filter: none;
+    opacity: 1;
+}
+
+/* ---------- Para áreas de compras ---------- */
+.b2b {
+    background: var(--ink);
+    color: #C3C8CE;
+}
+
+.b2b .section-title h2 {
+    color: #FFFFFF;
+}
+
+.b2b .section-title p {
+    color: #AEB4BB;
+}
+
+.b2b .section-subtitle {
+    color: #FF8A33;
+}
+
+.b2b-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.b2b-card {
+    display: flex;
+    flex-direction: column;
+    padding: 32px 28px;
+    border: 1px solid var(--ink-line);
+    border-radius: var(--radius);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.b2b-card h3 {
+    margin-bottom: 18px;
+    color: #FFFFFF;
+    font-size: 19px;
+}
+
+.b2b-card dl div {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--ink-line);
+}
+
+.b2b-card dt {
+    color: #8E959D;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.b2b-card dd {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.b2b-card dd a {
+    color: #FFFFFF;
+}
+
+.b2b-list {
+    display: grid;
+    gap: 12px;
+    list-style: none;
+}
+
+.b2b-list li {
+    position: relative;
+    padding-left: 26px;
+}
+
+.b2b-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 12px;
+    height: 7px;
+    border-left: 2px solid var(--primary);
+    border-bottom: 2px solid var(--primary);
+    transform: rotate(-45deg);
+}
+
+.b2b-cta {
+    margin-top: auto;
+    text-align: center;
+}
+
+.b2b-doc-text {
+    margin-bottom: 24px;
+}
+
+/* ---------- Preguntas frecuentes ---------- */
+.faq-inner {
+    max-width: 820px;
+}
+
+.faq .section-title {
+    margin-bottom: 36px;
+}
+
+.faq details {
+    border-bottom: 1px solid var(--border-color);
+    padding: 20px 4px;
+}
+
+.faq summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    color: var(--dark);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    content: "+";
+    color: var(--primary);
+    font-size: 24px;
+    line-height: 1;
+}
+
+.faq details[open] summary::after {
+    content: "–";
+}
+
+.faq details p {
+    margin-top: 12px;
+    color: var(--body-text);
+}
+
+/* Contacto */
+#contacto {
+    background: var(--sand);
+}
+
+/* Footer */
+footer {
+    background: var(--ink);
+}
+
+.contact-icon svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+    display: block;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+    .hero {
+        padding: 64px 0 72px;
+    }
+
+    .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 44px;
+    }
+
+    .hero-visual {
+        max-width: 560px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-visual {
+        height: 380px;
+    }
+
+    .b2b-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 72px 0;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-facts {
+        gap: 22px;
+    }
+
+    .hero-facts strong {
+        font-size: 24px;
+    }
+
+    .hero-visual {
+        height: 300px;
+        gap: 10px;
+    }
+
+    .product-image {
+        height: auto;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+}
