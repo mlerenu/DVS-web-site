@@ -537,6 +537,15 @@ section {
 
 .product-image img {
     cursor: zoom-in;
+    object-position: 50% 28%; /* fotos 2:3: el recorte muestra la prenda completa */
+}
+
+.product-card[data-id="pantalon-cargo"] .product-image img {
+    object-position: 50% 15%; /* que se vea la cintura */
+}
+
+.product-card[data-id="mameluco"] .product-image img {
+    object-position: 50% 6%; /* que se vea el cuello */
 }
 
 .product-actions {
