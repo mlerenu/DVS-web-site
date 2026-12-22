@@ -405,11 +405,36 @@ footer {
     background: var(--ink);
 }
 
+.contact-icon {
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    border: 1px solid var(--ink-line);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
 .contact-icon svg {
-    width: 16px;
-    height: 16px;
+    width: 19px;
+    height: 19px;
     fill: currentColor;
     display: block;
+}
+
+.contact-icon svg.icon-line {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.footer-contact-item:has(a:hover) .contact-icon {
+    background: var(--primary);
+    color: #FFFFFF;
 }
 
 /* ---------- Responsive ---------- */
